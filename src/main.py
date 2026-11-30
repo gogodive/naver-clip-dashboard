@@ -10,7 +10,7 @@ from pathlib import Path
 
 from src import keychain, notify
 from src.collect import collect_all, load_config
-from src.notion_status import build_status, update_callout
+from src.notion_status import build_status, is_notion_token, update_callout
 from src.render import render_html
 
 KST = timezone(timedelta(hours=9))
@@ -42,7 +42,11 @@ def main() -> int:
     # 토큰은 키체인이 우선, 없으면 환경변수(.env)
     notion_token = keychain.get(NOTION_KEYCHAIN_ACCOUNT) or os.environ.get("NOTION_TOKEN")
     page_id = config.get("notion", {}).get("hub_page_id")
-    if notion_token and page_id:
+    if notion_token and not is_notion_token(notion_token):
+        # 다른 비밀값이 잘못 들어간 것 — 노션으로 보내지 않는다. 값은 출력하지 않는다.
+        print("노션 토큰 형식이 아님(ntn_/secret_ 으로 시작해야 함) — 전송하지 않음")
+        alerts.append("키체인 notion-token 칸에 노션 토큰이 아닌 값이 있습니다 — 다시 넣어 주세요")
+    elif notion_token and page_id:
         if update_callout(notion_token, page_id, icon, status):
             print("노션 상태 콜아웃 갱신 완료")
         else:

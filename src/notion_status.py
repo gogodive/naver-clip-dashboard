@@ -62,6 +62,15 @@ def build_status(accounts: list[dict], generated_at: datetime) -> tuple[str, str
     return "✅", f"{stamp} 갱신 완료 · {total}개 계정 · 클립 {clips:,}개"
 
 
+def is_notion_token(value: str | None) -> bool:
+    """노션 통합 시크릿 형식인지. 아니면 노션으로 보내지 않는다.
+
+    키체인 칸에 다른 비밀값(맥 비밀번호 등)이 잘못 들어가면 401 이 나기 전에
+    이미 노션 서버로 전송된다. 형식이 맞을 때만 보낸다.
+    """
+    return bool(value) and value.startswith(("ntn_", "secret_"))
+
+
 def update_callout(token: str, page_id: str, icon: str, text: str) -> bool:
     """페이지의 첫 콜아웃 블록을 갱신. 성공 시 True."""
     headers = {

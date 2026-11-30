@@ -74,3 +74,21 @@ def test_captcha_challenge_outranks_everything():
     assert "캡차/2차 인증" in text
     assert "src.setup_login c" in text
     assert "0/3개 계정" in text
+
+
+def test_is_notion_token_accepts_real_formats():
+    from src.notion_status import is_notion_token
+    assert is_notion_token("ntn_" + "a" * 46)
+    assert is_notion_token("secret_" + "a" * 43)
+
+
+def test_is_notion_token_rejects_other_secrets():
+    """키체인 칸에 맥 비밀번호를 잘못 넣은 일이 실제로 있었다(2026-11-30).
+
+    형식이 아니면 노션 서버로 절대 보내지 않는다 — 401 이 나도 이미 전송된 뒤다.
+    """
+    from src.notion_status import is_notion_token
+    assert not is_notion_token("my-mac-password")
+    assert not is_notion_token("")
+    assert not is_notion_token(None)
+    assert not is_notion_token(" ntn_" + "a" * 46)
