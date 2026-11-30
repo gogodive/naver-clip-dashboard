@@ -33,26 +33,29 @@ def test_wait_for_network_gives_up(monkeypatch):
     assert not clipapi.wait_for_network(timeout_s=0, interval_s=0)
 
 
-def test_notify_escapes_quotes(monkeypatch):
-    """메시지에 따옴표가 있어도 AppleScript 가 깨지면 안 된다 — 경보가 안 뜨면 끝이다."""
+def test_notify_uses_alert_dialog_not_banner(monkeypatch):
+    """배너(display notification)는 '스크립트 편집기' 알림 권한이 없으면 성공을 반환하고도
+    소리 없이 버려진다(2026-11-30 확인). 권한이 필요 없는 경고창으로 띄워야 한다."""
     seen = {}
 
-    class R:
-        returncode = 0
+    def fake_popen(cmd, **k):
+        seen["cmd"] = cmd
+        seen["kw"] = k
 
-    def fake_run(cmd, **k):
-        seen["script"] = cmd[2]
-        return R()
-
-    monkeypatch.setattr(notify.subprocess, "run", fake_run)
+    monkeypatch.setattr(notify.subprocess, "Popen", fake_popen)
     assert notify.mac('제목 "A"', '본문 "B" \\ 끝')
-    assert '\\"A\\"' in seen["script"]
-    assert '\\"B\\"' in seen["script"]
+    script = seen["cmd"][2]
+    assert script.startswith("display alert")
+    assert "display notification" not in script
+    assert "giving up after" in script            # 무한정 떠 있지 않게
+    assert '\\"A\\"' in script and '\\"B\\"' in script
+    # 창이 닫힐 때까지 기다리면 수집이 멈춘다 — 분리해서 띄우고, 부모가 끝나도 살아남아야 한다
+    assert seen["kw"].get("start_new_session") is True
 
 
 def test_notify_never_raises(monkeypatch):
     def boom(*a, **k):
         raise OSError("osascript 없음")
 
-    monkeypatch.setattr(notify.subprocess, "run", boom)
+    monkeypatch.setattr(notify.subprocess, "Popen", boom)
     assert notify.mac("t", "m") is False

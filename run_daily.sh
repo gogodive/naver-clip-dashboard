@@ -9,10 +9,12 @@ mkdir -p logs
 # NOTION_TOKEN 등 (git 에 올라가지 않는 파일)
 [ -f .env ] && set -a && . ./.env && set +a
 
-# 파이썬 바깥에서 보내는 경보 — 파이썬이 아예 안 켜질 때도 알림이 가야 한다.
+# 파이썬 바깥에서 보내는 경보 — 파이썬이 아예 안 켜질 때도 경고창이 떠야 한다.
 # (src/notify.py 는 파이썬 안에 있어서 venv 가 깨지면 같이 죽는다)
+# 배너 알림은 권한이 없으면 소리 없이 버려지므로 경고창을 쓴다. 창이 닫힐 때까지
+# 기다리지 않도록 뒤로 보낸다 — plist 의 AbandonProcessGroup 덕에 작업이 끝나도 남는다.
 alert() {
-  osascript -e "display notification \"$1\" with title \"🚨 네이버 클립 대시보드\" sound name \"Basso\"" >/dev/null 2>&1
+  osascript -e "display alert \"🚨 네이버 클립 대시보드\" message \"$1\" as critical giving up after 86400" >/dev/null 2>&1 &
 }
 
 venv_ok() { .venv/bin/python -c "import requests, yaml, jinja2, playwright" >/dev/null 2>&1; }
