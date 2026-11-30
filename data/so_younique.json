@@ -4,9 +4,9 @@
  "clip_id": "so_younique",
  "profile_key": "4FGok2e8KK5bEKb6O57U",
  "nickname": "운동하는 디자이너",
- "followers": 50,
+ "followers": 52,
  "registered_at": "2026-07-07T13:13:48.000",
- "fetched_at": "2026-10-27T05:00:03.226297+09:00",
+ "fetched_at": "2026-11-30T17:26:06.142600+09:00",
  "data_through": null,
  "data_from": null,
  "totals": {
@@ -931,85 +931,212 @@
    "revisit_user": 0,
    "follow_contribution": 0,
    "follow": 1
+  },
+  {
+   "date": "2026-10-25",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
+  },
+  {
+   "date": "2026-10-26",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": -1
+  },
+  {
+   "date": "2026-10-27",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
+  },
+  {
+   "date": "2026-10-28",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 3
+  },
+  {
+   "date": "2026-10-29",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
+  },
+  {
+   "date": "2026-10-30",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": -1
+  },
+  {
+   "date": "2026-10-31",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
+  },
+  {
+   "date": "2026-11-01",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
+  },
+  {
+   "date": "2026-11-02",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
+  },
+  {
+   "date": "2026-11-03",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
+  },
+  {
+   "date": "2026-11-04",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
+  },
+  {
+   "date": "2026-11-05",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
+  },
+  {
+   "date": "2026-11-06",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 1
+  },
+  {
+   "date": "2026-11-07",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
+  },
+  {
+   "date": "2026-11-08",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": -1
+  },
+  {
+   "date": "2026-11-09",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 1
+  },
+  {
+   "date": "2026-11-10",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
+  },
+  {
+   "date": "2026-11-11",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
+  },
+  {
+   "date": "2026-11-12",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
+  },
+  {
+   "date": "2026-11-13",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
+  },
+  {
+   "date": "2026-11-14",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
+  },
+  {
+   "date": "2026-11-15",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
+  },
+  {
+   "date": "2026-11-16",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
+  },
+  {
+   "date": "2026-11-17",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
+  },
+  {
+   "date": "2026-11-18",
+   "play": 0,
+   "new_user": 0,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": -1
   }
  ],
  "entry_points": [],
- "age_gender": [
-  {
-   "age": "AGE_10",
-   "gender": "MALE",
-   "play": 0,
-   "ratio": 0
-  },
-  {
-   "age": "AGE_10",
-   "gender": "FEMALE",
-   "play": 0,
-   "ratio": 0
-  },
-  {
-   "age": "AGE_20",
-   "gender": "MALE",
-   "play": 0,
-   "ratio": 0
-  },
-  {
-   "age": "AGE_20",
-   "gender": "FEMALE",
-   "play": 0,
-   "ratio": 0
-  },
-  {
-   "age": "AGE_30",
-   "gender": "MALE",
-   "play": 0,
-   "ratio": 0
-  },
-  {
-   "age": "AGE_30",
-   "gender": "FEMALE",
-   "play": 0,
-   "ratio": 0
-  },
-  {
-   "age": "AGE_40",
-   "gender": "MALE",
-   "play": 0,
-   "ratio": 0
-  },
-  {
-   "age": "AGE_40",
-   "gender": "FEMALE",
-   "play": 0,
-   "ratio": 0
-  },
-  {
-   "age": "AGE_50",
-   "gender": "MALE",
-   "play": 0,
-   "ratio": 0
-  },
-  {
-   "age": "AGE_50",
-   "gender": "FEMALE",
-   "play": 0,
-   "ratio": 0
-  },
-  {
-   "age": "AGE_60_UP",
-   "gender": "MALE",
-   "play": 0,
-   "ratio": 0
-  },
-  {
-   "age": "AGE_60_UP",
-   "gender": "FEMALE",
-   "play": 0,
-   "ratio": 0
-  }
- ],
+ "age_gender": [],
  "clips": [],
  "error": null,
- "session_days_left": -28.0,
+ "session_days_left": -62.5,
  "has_credentials": false
 }
