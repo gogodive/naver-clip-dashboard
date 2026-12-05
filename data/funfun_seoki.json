@@ -6,17 +6,17 @@
  "nickname": "물 만난 약사",
  "followers": 166,
  "registered_at": "2026-06-02T09:35:44.000",
- "fetched_at": "2026-12-05T05:00:02.374669+09:00",
- "data_through": "2026-12-03",
+ "fetched_at": "2026-12-06T05:00:02.590662+09:00",
+ "data_through": "2026-12-04",
  "data_from": "2026-06-02",
  "totals": {
   "play": {
-   "count": 26877,
+   "count": 26885,
    "diff_rate": null,
    "diff_type": null
   },
   "unique_user": {
-   "count": 13449,
+   "count": 13453,
    "diff_rate": null,
    "diff_type": null
   },
@@ -31,19 +31,19 @@
    "diff_type": null
   },
   "exposure": 40880,
-  "click": 2253,
+  "click": 2254,
   "click_rate": 5.5
  },
  "recent7": {
   "play": {
-   "count": 18,
-   "diff_rate": 53.8,
+   "count": 25,
+   "diff_rate": 26.5,
    "diff_type": "DOWN"
   },
   "unique_user": {
-   "count": 14,
-   "diff_rate": 17.6,
-   "diff_type": "DOWN"
+   "count": 17,
+   "diff_rate": 6.3,
+   "diff_type": "UP"
   },
   "like": {
    "count": null,
@@ -56,8 +56,8 @@
    "diff_type": null
   },
   "exposure": 17,
-  "click": 3,
-  "click_rate": 17.6
+  "click": 4,
+  "click_rate": 23.5
  },
  "daily": [
   {
@@ -1531,6 +1531,14 @@
    "revisit_user": 0,
    "follow_contribution": 0,
    "follow": -1
+  },
+  {
+   "date": "2026-12-04",
+   "play": 8,
+   "new_user": 4,
+   "revisit_user": 1,
+   "follow_contribution": 0,
+   "follow": 0
   }
  ],
  "entry_points": [
@@ -1541,7 +1549,7 @@
   },
   {
    "name": "네이버 통합 검색",
-   "play": 1433,
+   "play": 1439,
    "ratio": 5.3
   },
   {
@@ -1551,7 +1559,7 @@
   },
   {
    "name": "클립프로필 엔드뷰어",
-   "play": 219,
+   "play": 220,
    "ratio": 0.8
   },
   {
@@ -1613,6 +1621,11 @@
    "name": "연예",
    "play": 3,
    "ratio": 0.0
+  },
+  {
+   "name": "네이버 동영상 검색",
+   "play": 1,
+   "ratio": 0.0
   }
  ],
  "age_gender": [
@@ -1643,7 +1656,7 @@
   {
    "age": "AGE_30",
    "gender": "MALE",
-   "play": 1004,
+   "play": 1005,
    "ratio": 4
   },
   {
@@ -1655,13 +1668,13 @@
   {
    "age": "AGE_40",
    "gender": "MALE",
-   "play": 5189,
+   "play": 5190,
    "ratio": 20
   },
   {
    "age": "AGE_40",
    "gender": "FEMALE",
-   "play": 6492,
+   "play": 6493,
    "ratio": 25
   },
   {
@@ -1673,7 +1686,7 @@
   {
    "age": "AGE_50",
    "gender": "FEMALE",
-   "play": 4390,
+   "play": 4395,
    "ratio": 17
   },
   {
@@ -1803,7 +1816,7 @@
      "ratio": 5
     }
    ],
-   "last_seen": "2026-12-05T05:00:02.374669+09:00"
+   "last_seen": "2026-12-06T05:00:02.590662+09:00"
   },
   {
    "no": 7064055,
@@ -1818,40 +1831,45 @@
    "category": "OUTDOOR/WATERACTIVITIES",
    "exposure_status": "EXPOSURE",
    "deleted": false,
-   "unique_user": 58,
+   "unique_user": 60,
    "exposure": 20,
    "click": 4,
    "click_rate": 20.0,
    "entry_points": [
     {
      "name": "네이버 통합 검색",
-     "play": 69,
-     "ratio": 67.6
+     "play": 73,
+     "ratio": 68.2
     },
     {
      "name": "네이버 클립 검색",
      "play": 14,
-     "ratio": 13.7
+     "ratio": 13.0
     },
     {
      "name": "클립프로필 엔드뷰어",
      "play": 8,
-     "ratio": 7.8
+     "ratio": 7.4
     },
     {
      "name": "기타",
      "play": 5,
-     "ratio": 4.9
+     "ratio": 4.6
     },
     {
      "name": "플레이스",
      "play": 3,
-     "ratio": 2.9
+     "ratio": 2.8
     },
     {
      "name": "네이버 클립 정보태그 브릿지",
      "play": 3,
-     "ratio": 2.9
+     "ratio": 2.8
+    },
+    {
+     "name": "네이버 동영상 검색",
+     "play": 1,
+     "ratio": 0.9
     }
    ],
    "age_gender": [
@@ -1877,31 +1895,31 @@
      "age": "AGE_20",
      "gender": "FEMALE",
      "play": 2,
-     "ratio": 3
+     "ratio": 2
     },
     {
      "age": "AGE_30",
      "gender": "MALE",
      "play": 13,
-     "ratio": 16
+     "ratio": 15
     },
     {
      "age": "AGE_30",
      "gender": "FEMALE",
      "play": 10,
-     "ratio": 13
+     "ratio": 12
     },
     {
      "age": "AGE_40",
      "gender": "MALE",
      "play": 14,
-     "ratio": 18
+     "ratio": 17
     },
     {
      "age": "AGE_40",
      "gender": "FEMALE",
      "play": 14,
-     "ratio": 18
+     "ratio": 17
     },
     {
      "age": "AGE_50",
@@ -1912,8 +1930,8 @@
     {
      "age": "AGE_50",
      "gender": "FEMALE",
-     "play": 23,
-     "ratio": 29
+     "play": 28,
+     "ratio": 33
     },
     {
      "age": "AGE_60_UP",
@@ -1928,7 +1946,7 @@
      "ratio": 0
     }
    ],
-   "last_seen": "2026-12-05T05:00:02.374669+09:00"
+   "last_seen": "2026-12-06T05:00:02.590662+09:00"
   },
   {
    "no": 5821345,
@@ -2058,7 +2076,7 @@
      "ratio": 0
     }
    ],
-   "last_seen": "2026-12-05T05:00:02.374669+09:00"
+   "last_seen": "2026-12-06T05:00:02.590662+09:00"
   },
   {
    "no": 5710713,
@@ -2073,14 +2091,14 @@
    "category": "OUTDOOR/WATERACTIVITIES",
    "exposure_status": "EXPOSURE",
    "deleted": false,
-   "unique_user": 154,
+   "unique_user": 155,
    "exposure": 61,
    "click": 5,
    "click_rate": 8.2,
    "entry_points": [
     {
      "name": "네이버 통합 검색",
-     "play": 204,
+     "play": 205,
      "ratio": 92.3
     },
     {
@@ -2150,7 +2168,7 @@
     {
      "age": "AGE_40",
      "gender": "FEMALE",
-     "play": 45,
+     "play": 46,
      "ratio": 25
     },
     {
@@ -2178,7 +2196,7 @@
      "ratio": 3
     }
    ],
-   "last_seen": "2026-12-05T05:00:02.374669+09:00"
+   "last_seen": "2026-12-06T05:00:02.590662+09:00"
   },
   {
    "no": 5352411,
@@ -2193,19 +2211,19 @@
    "category": "OUTDOOR/WATERACTIVITIES",
    "exposure_status": "EXPOSURE",
    "deleted": false,
-   "unique_user": 1451,
+   "unique_user": 1452,
    "exposure": 2524,
-   "click": 165,
-   "click_rate": 6.5,
+   "click": 166,
+   "click_rate": 6.6,
    "entry_points": [
     {
      "name": "네이버 홈",
      "play": 1750,
-     "ratio": 88.2
+     "ratio": 88.1
     },
     {
      "name": "네이버 통합 검색",
-     "play": 163,
+     "play": 164,
      "ratio": 8.2
     },
     {
@@ -2215,8 +2233,8 @@
     },
     {
      "name": "클립프로필 엔드뷰어",
-     "play": 23,
-     "ratio": 1.1
+     "play": 24,
+     "ratio": 1.2
     },
     {
      "name": "네이버 클립 검색",
@@ -2267,7 +2285,7 @@
     {
      "age": "AGE_30",
      "gender": "MALE",
-     "play": 104,
+     "play": 105,
      "ratio": 5
     },
     {
@@ -2279,7 +2297,7 @@
     {
      "age": "AGE_40",
      "gender": "MALE",
-     "play": 480,
+     "play": 481,
      "ratio": 25
     },
     {
@@ -2313,7 +2331,7 @@
      "ratio": 3
     }
    ],
-   "last_seen": "2026-12-05T05:00:02.374669+09:00"
+   "last_seen": "2026-12-06T05:00:02.590662+09:00"
   },
   {
    "no": 5142740,
@@ -2458,10 +2476,10 @@
      "ratio": 6
     }
    ],
-   "last_seen": "2026-12-05T05:00:02.374669+09:00"
+   "last_seen": "2026-12-06T05:00:02.590662+09:00"
   }
  ],
  "error": null,
- "session_days_left": -67.0,
+ "session_days_left": -68.0,
  "has_credentials": false
 }
