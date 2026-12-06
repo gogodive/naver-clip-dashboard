@@ -4,10 +4,10 @@
  "clip_id": "funfun_seoki",
  "profile_key": "dPxqMETGKSZjVeVkDp30",
  "nickname": "물 만난 약사",
- "followers": 166,
+ "followers": 167,
  "registered_at": "2026-06-02T09:35:44.000",
- "fetched_at": "2026-12-06T05:00:02.590662+09:00",
- "data_through": "2026-12-04",
+ "fetched_at": "2026-12-07T05:00:06.470740+09:00",
+ "data_through": "2026-12-05",
  "data_from": "2026-06-02",
  "totals": {
   "play": {
@@ -30,20 +30,20 @@
    "diff_rate": null,
    "diff_type": null
   },
-  "exposure": 40880,
+  "exposure": 40882,
   "click": 2254,
   "click_rate": 5.5
  },
  "recent7": {
   "play": {
-   "count": 25,
-   "diff_rate": 26.5,
+   "count": 22,
+   "diff_rate": 37.1,
    "diff_type": "DOWN"
   },
   "unique_user": {
-   "count": 17,
-   "diff_rate": 6.3,
-   "diff_type": "UP"
+   "count": 16,
+   "diff_rate": 5.9,
+   "diff_type": "DOWN"
   },
   "like": {
    "count": null,
@@ -55,9 +55,9 @@
    "diff_rate": null,
    "diff_type": null
   },
-  "exposure": 17,
-  "click": 4,
-  "click_rate": 23.5
+  "exposure": 11,
+  "click": 3,
+  "click_rate": 27.3
  },
  "daily": [
   {
@@ -1816,7 +1816,7 @@
      "ratio": 5
     }
    ],
-   "last_seen": "2026-12-06T05:00:02.590662+09:00"
+   "last_seen": "2026-12-07T05:00:06.470740+09:00"
   },
   {
    "no": 7064055,
@@ -1826,7 +1826,7 @@
    "thumbnail": "https://clip-service-phinf.pstatic.net/MjAyNjA5MThfMjcg/MDAxNzg5NzA1NTI5Mzg4.lAz5mJNfkb5rR1H78bBDAsJTT4TD36RFtPaC9Ycj7Aog.HLULup2bM7CD4bcquN8wUc6l6saFxNO_8gQh4irEs3Yg.JPEG/thumbnail-B5DE1533-0420-4C8C-B0C5-B5E4D3667D32.jpg",
    "posted_at": "2026-09-18T13:25:34.000+09:00",
    "duration": 32.623,
-   "play": 114,
+   "play": 115,
    "like": 4,
    "category": "OUTDOOR/WATERACTIVITIES",
    "exposure_status": "EXPOSURE",
@@ -1946,7 +1946,7 @@
      "ratio": 0
     }
    ],
-   "last_seen": "2026-12-06T05:00:02.590662+09:00"
+   "last_seen": "2026-12-07T05:00:06.470740+09:00"
   },
   {
    "no": 5821345,
@@ -2076,7 +2076,7 @@
      "ratio": 0
     }
    ],
-   "last_seen": "2026-12-06T05:00:02.590662+09:00"
+   "last_seen": "2026-12-07T05:00:06.470740+09:00"
   },
   {
    "no": 5710713,
@@ -2086,7 +2086,7 @@
    "thumbnail": "https://clip-service-phinf.pstatic.net/MjAyNjA4MDdfMjM1/MDAxNzg2MDkyMDkzNzQ0.J2NHleX5XqfwD8KYl-Wpb9RstBw2EI5zKpjww34wyDcg.P4NV2o6jFnh5l_l0drh3Y9YT5XidV_MAmmlGBO3BaQwg.JPEG/thumbnail-43FBEA46-7EBE-4C77-A468-411FF612DBDC.jpg",
    "posted_at": "2026-08-07T17:41:42.000+09:00",
    "duration": 43.792,
-   "play": 243,
+   "play": 245,
    "like": 1,
    "category": "OUTDOOR/WATERACTIVITIES",
    "exposure_status": "EXPOSURE",
@@ -2196,7 +2196,7 @@
      "ratio": 3
     }
    ],
-   "last_seen": "2026-12-06T05:00:02.590662+09:00"
+   "last_seen": "2026-12-07T05:00:06.470740+09:00"
   },
   {
    "no": 5352411,
@@ -2206,13 +2206,13 @@
    "thumbnail": "https://clip-service-phinf.pstatic.net/MjAyNjA3MjRfMTE1/MDAxNzg0ODgxMzM0NDMz.iYqc18PrKfMXogIzpLSR1j5b5uOl-Eoif-HjOB40GwUg.CEscFBw5LgU3ySAJt5ZT6Twtgn-MAWC-SvF5UWt1LxQg.JPEG/thumbnail-FE0547F8-69D0-46E2-9904-631EA388EDA0.jpg",
    "posted_at": "2026-07-24T17:22:20.000+09:00",
    "duration": 90.0,
-   "play": 1998,
+   "play": 2001,
    "like": 13,
    "category": "OUTDOOR/WATERACTIVITIES",
    "exposure_status": "EXPOSURE",
    "deleted": false,
    "unique_user": 1452,
-   "exposure": 2524,
+   "exposure": 2525,
    "click": 166,
    "click_rate": 6.6,
    "entry_points": [
@@ -2331,7 +2331,7 @@
      "ratio": 3
     }
    ],
-   "last_seen": "2026-12-06T05:00:02.590662+09:00"
+   "last_seen": "2026-12-07T05:00:06.470740+09:00"
   },
   {
    "no": 5142740,
@@ -2347,7 +2347,7 @@
    "exposure_status": "EXPOSURE",
    "deleted": false,
    "unique_user": 2710,
-   "exposure": 4458,
+   "exposure": 4459,
    "click": 223,
    "click_rate": 5.0,
    "entry_points": [
@@ -2476,10 +2476,10 @@
      "ratio": 6
     }
    ],
-   "last_seen": "2026-12-06T05:00:02.590662+09:00"
+   "last_seen": "2026-12-07T05:00:06.470740+09:00"
   }
  ],
  "error": null,
- "session_days_left": -68.0,
+ "session_days_left": -69.0,
  "has_credentials": false
 }
