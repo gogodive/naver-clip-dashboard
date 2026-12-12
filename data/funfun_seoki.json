@@ -6,17 +6,17 @@
  "nickname": "물 만난 약사",
  "followers": 169,
  "registered_at": "2026-06-02T09:35:44.000",
- "fetched_at": "2026-12-12T05:00:02.493930+09:00",
- "data_through": "2026-12-10",
+ "fetched_at": "2026-12-13T05:00:02.594860+09:00",
+ "data_through": "2026-12-11",
  "data_from": "2026-06-02",
  "totals": {
   "play": {
-   "count": 26905,
+   "count": 26907,
    "diff_rate": null,
    "diff_type": null
   },
   "unique_user": {
-   "count": 13468,
+   "count": 13469,
    "diff_rate": null,
    "diff_type": null
   },
@@ -30,19 +30,19 @@
    "diff_rate": null,
    "diff_type": null
   },
-  "exposure": 40888,
-  "click": 2257,
+  "exposure": 40892,
+  "click": 2258,
   "click_rate": 5.5
  },
  "recent7": {
   "play": {
-   "count": 28,
-   "diff_rate": 55.6,
-   "diff_type": "UP"
+   "count": 22,
+   "diff_rate": 12.0,
+   "diff_type": "DOWN"
   },
   "unique_user": {
-   "count": 21,
-   "diff_rate": 50.0,
+   "count": 18,
+   "diff_rate": 5.9,
    "diff_type": "UP"
   },
   "like": {
@@ -55,9 +55,9 @@
    "diff_rate": null,
    "diff_type": null
   },
-  "exposure": 8,
+  "exposure": 12,
   "click": 4,
-  "click_rate": 50.0
+  "click_rate": 33.3
  },
  "daily": [
   {
@@ -1587,6 +1587,14 @@
    "revisit_user": 1,
    "follow_contribution": 0,
    "follow": 1
+  },
+  {
+   "date": "2026-12-11",
+   "play": 2,
+   "new_user": 1,
+   "revisit_user": 1,
+   "follow_contribution": 0,
+   "follow": 0
   }
  ],
  "entry_points": [
@@ -1597,7 +1605,7 @@
   },
   {
    "name": "네이버 통합 검색",
-   "play": 1455,
+   "play": 1456,
    "ratio": 5.4
   },
   {
@@ -1607,7 +1615,7 @@
   },
   {
    "name": "클립프로필 엔드뷰어",
-   "play": 223,
+   "play": 224,
    "ratio": 0.8
   },
   {
@@ -1716,7 +1724,7 @@
   {
    "age": "AGE_40",
    "gender": "MALE",
-   "play": 5197,
+   "play": 5198,
    "ratio": 20
   },
   {
@@ -1728,7 +1736,7 @@
   {
    "age": "AGE_50",
    "gender": "MALE",
-   "play": 4931,
+   "play": 4932,
    "ratio": 19
   },
   {
@@ -1765,7 +1773,7 @@
    "exposure_status": "EXPOSURE",
    "deleted": false,
    "unique_user": 40,
-   "exposure": 17,
+   "exposure": 18,
    "click": 0,
    "click_rate": 0.0,
    "entry_points": [
@@ -1864,7 +1872,7 @@
      "ratio": 5
     }
    ],
-   "last_seen": "2026-12-12T05:00:02.493930+09:00"
+   "last_seen": "2026-12-13T05:00:02.594860+09:00"
   },
   {
    "no": 7064055,
@@ -1880,9 +1888,9 @@
    "exposure_status": "EXPOSURE",
    "deleted": false,
    "unique_user": 61,
-   "exposure": 21,
+   "exposure": 22,
    "click": 4,
-   "click_rate": 19.0,
+   "click_rate": 18.2,
    "entry_points": [
     {
      "name": "네이버 통합 검색",
@@ -1994,7 +2002,7 @@
      "ratio": 0
     }
    ],
-   "last_seen": "2026-12-12T05:00:02.493930+09:00"
+   "last_seen": "2026-12-13T05:00:02.594860+09:00"
   },
   {
    "no": 5821345,
@@ -2004,7 +2012,7 @@
    "thumbnail": "https://clip-service-phinf.pstatic.net/MjAyNjA4MTFfMTg1/MDAxNzg2NDM3MTg3NzQy.udqy3sU0ikc25S-GR5NgY98YoAqrc-KdvPIRzNt9UxUg.lnQhVOmA0afliv0H3RZVVjrPAzLgrt-7-SlMbIQ-Db8g.JPEG/thumbnail-51A949E1-0EFE-4676-B318-F490A625D3C3.jpg",
    "posted_at": "2026-08-11T17:33:14.000+09:00",
    "duration": 42.097,
-   "play": 210,
+   "play": 211,
    "like": 6,
    "category": "OUTDOOR/WATERACTIVITIES",
    "exposure_status": "EXPOSURE",
@@ -2124,7 +2132,7 @@
      "ratio": 0
     }
    ],
-   "last_seen": "2026-12-12T05:00:02.493930+09:00"
+   "last_seen": "2026-12-13T05:00:02.594860+09:00"
   },
   {
    "no": 5710713,
@@ -2244,7 +2252,7 @@
      "ratio": 3
     }
    ],
-   "last_seen": "2026-12-12T05:00:02.493930+09:00"
+   "last_seen": "2026-12-13T05:00:02.594860+09:00"
   },
   {
    "no": 5352411,
@@ -2254,29 +2262,29 @@
    "thumbnail": "https://clip-service-phinf.pstatic.net/MjAyNjA3MjRfMTE1/MDAxNzg0ODgxMzM0NDMz.iYqc18PrKfMXogIzpLSR1j5b5uOl-Eoif-HjOB40GwUg.CEscFBw5LgU3ySAJt5ZT6Twtgn-MAWC-SvF5UWt1LxQg.JPEG/thumbnail-FE0547F8-69D0-46E2-9904-631EA388EDA0.jpg",
    "posted_at": "2026-07-24T17:22:20.000+09:00",
    "duration": 90.0,
-   "play": 2014,
+   "play": 2018,
    "like": 14,
    "category": "OUTDOOR/WATERACTIVITIES",
    "exposure_status": "EXPOSURE",
    "deleted": false,
-   "unique_user": 1462,
-   "exposure": 2527,
-   "click": 169,
+   "unique_user": 1463,
+   "exposure": 2528,
+   "click": 170,
    "click_rate": 6.7,
    "entry_points": [
     {
      "name": "네이버 홈",
      "play": 1750,
-     "ratio": 87.5
+     "ratio": 87.4
     },
     {
      "name": "네이버 통합 검색",
-     "play": 174,
+     "play": 175,
      "ratio": 8.7
     },
     {
      "name": "클립프로필 엔드뷰어",
-     "play": 27,
+     "play": 28,
      "ratio": 1.3
     },
     {
@@ -2287,7 +2295,7 @@
     {
      "name": "네이버 클립 검색",
      "play": 12,
-     "ratio": 0.6
+     "ratio": 0.5
     },
     {
      "name": "네이버 클립 추천",
@@ -2297,7 +2305,7 @@
     {
      "name": "네이버 클립 구독",
      "play": 2,
-     "ratio": 0.1
+     "ratio": 0.0
     },
     {
      "name": "알림",
@@ -2345,7 +2353,7 @@
     {
      "age": "AGE_40",
      "gender": "MALE",
-     "play": 486,
+     "play": 487,
      "ratio": 25
     },
     {
@@ -2357,7 +2365,7 @@
     {
      "age": "AGE_50",
      "gender": "MALE",
-     "play": 469,
+     "play": 470,
      "ratio": 24
     },
     {
@@ -2379,7 +2387,7 @@
      "ratio": 3
     }
    ],
-   "last_seen": "2026-12-12T05:00:02.493930+09:00"
+   "last_seen": "2026-12-13T05:00:02.594860+09:00"
   },
   {
    "no": 5142740,
@@ -2395,7 +2403,7 @@
    "exposure_status": "EXPOSURE",
    "deleted": false,
    "unique_user": 2710,
-   "exposure": 4461,
+   "exposure": 4462,
    "click": 223,
    "click_rate": 5.0,
    "entry_points": [
@@ -2524,10 +2532,10 @@
      "ratio": 6
     }
    ],
-   "last_seen": "2026-12-12T05:00:02.493930+09:00"
+   "last_seen": "2026-12-13T05:00:02.594860+09:00"
   }
  ],
  "error": null,
- "session_days_left": -74.0,
+ "session_days_left": -75.0,
  "has_credentials": false
 }
