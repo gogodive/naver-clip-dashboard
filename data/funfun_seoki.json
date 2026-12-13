@@ -4,19 +4,19 @@
  "clip_id": "funfun_seoki",
  "profile_key": "dPxqMETGKSZjVeVkDp30",
  "nickname": "물 만난 약사",
- "followers": 169,
+ "followers": 170,
  "registered_at": "2026-06-02T09:35:44.000",
- "fetched_at": "2026-12-13T05:00:02.594860+09:00",
- "data_through": "2026-12-11",
+ "fetched_at": "2026-12-14T05:00:06.339994+09:00",
+ "data_through": "2026-12-12",
  "data_from": "2026-06-02",
  "totals": {
   "play": {
-   "count": 26907,
+   "count": 26910,
    "diff_rate": null,
    "diff_type": null
   },
   "unique_user": {
-   "count": 13469,
+   "count": 13471,
    "diff_rate": null,
    "diff_type": null
   },
@@ -36,13 +36,13 @@
  },
  "recent7": {
   "play": {
-   "count": 22,
-   "diff_rate": 12.0,
-   "diff_type": "DOWN"
+   "count": 25,
+   "diff_rate": 13.6,
+   "diff_type": "UP"
   },
   "unique_user": {
-   "count": 18,
-   "diff_rate": 5.9,
+   "count": 20,
+   "diff_rate": 25.0,
    "diff_type": "UP"
   },
   "like": {
@@ -55,9 +55,9 @@
    "diff_rate": null,
    "diff_type": null
   },
-  "exposure": 12,
+  "exposure": 10,
   "click": 4,
-  "click_rate": 33.3
+  "click_rate": 40.0
  },
  "daily": [
   {
@@ -1595,6 +1595,14 @@
    "revisit_user": 1,
    "follow_contribution": 0,
    "follow": 0
+  },
+  {
+   "date": "2026-12-12",
+   "play": 3,
+   "new_user": 2,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 0
   }
  ],
  "entry_points": [
@@ -1605,7 +1613,7 @@
   },
   {
    "name": "네이버 통합 검색",
-   "play": 1456,
+   "play": 1459,
    "ratio": 5.4
   },
   {
@@ -1767,7 +1775,7 @@
    "thumbnail": "https://clip-service-phinf.pstatic.net/MjAyNjEwMTJfMjI2/MDAxNzkxNzk0MDg4ODk5.M2xlRNu4QAW_FOQPDw9iozfuJ16VytpxKgRHWg_kUtkg.5WexEgG8U7EyePRn3kneG_aVbuyXU3eKYFSRig-QXFsg.JPEG/thumbnail-B68033B7-B1DC-414B-9F06-0C5A990AAAFE.jpg",
    "posted_at": "2026-10-12T17:34:55.000+09:00",
    "duration": 33.18,
-   "play": 86,
+   "play": 90,
    "like": 0,
    "category": "OUTDOOR/WATERACTIVITIES",
    "exposure_status": "EXPOSURE",
@@ -1872,7 +1880,7 @@
      "ratio": 5
     }
    ],
-   "last_seen": "2026-12-13T05:00:02.594860+09:00"
+   "last_seen": "2026-12-14T05:00:06.339994+09:00"
   },
   {
    "no": 7064055,
@@ -1882,7 +1890,7 @@
    "thumbnail": "https://clip-service-phinf.pstatic.net/MjAyNjA5MThfMjcg/MDAxNzg5NzA1NTI5Mzg4.lAz5mJNfkb5rR1H78bBDAsJTT4TD36RFtPaC9Ycj7Aog.HLULup2bM7CD4bcquN8wUc6l6saFxNO_8gQh4irEs3Yg.JPEG/thumbnail-B5DE1533-0420-4C8C-B0C5-B5E4D3667D32.jpg",
    "posted_at": "2026-09-18T13:25:34.000+09:00",
    "duration": 32.623,
-   "play": 115,
+   "play": 121,
    "like": 4,
    "category": "OUTDOOR/WATERACTIVITIES",
    "exposure_status": "EXPOSURE",
@@ -2002,7 +2010,7 @@
      "ratio": 0
     }
    ],
-   "last_seen": "2026-12-13T05:00:02.594860+09:00"
+   "last_seen": "2026-12-14T05:00:06.339994+09:00"
   },
   {
    "no": 5821345,
@@ -2132,7 +2140,7 @@
      "ratio": 0
     }
    ],
-   "last_seen": "2026-12-13T05:00:02.594860+09:00"
+   "last_seen": "2026-12-14T05:00:06.339994+09:00"
   },
   {
    "no": 5710713,
@@ -2252,7 +2260,7 @@
      "ratio": 3
     }
    ],
-   "last_seen": "2026-12-13T05:00:02.594860+09:00"
+   "last_seen": "2026-12-14T05:00:06.339994+09:00"
   },
   {
    "no": 5352411,
@@ -2262,12 +2270,12 @@
    "thumbnail": "https://clip-service-phinf.pstatic.net/MjAyNjA3MjRfMTE1/MDAxNzg0ODgxMzM0NDMz.iYqc18PrKfMXogIzpLSR1j5b5uOl-Eoif-HjOB40GwUg.CEscFBw5LgU3ySAJt5ZT6Twtgn-MAWC-SvF5UWt1LxQg.JPEG/thumbnail-FE0547F8-69D0-46E2-9904-631EA388EDA0.jpg",
    "posted_at": "2026-07-24T17:22:20.000+09:00",
    "duration": 90.0,
-   "play": 2018,
-   "like": 14,
+   "play": 2022,
+   "like": 15,
    "category": "OUTDOOR/WATERACTIVITIES",
    "exposure_status": "EXPOSURE",
    "deleted": false,
-   "unique_user": 1463,
+   "unique_user": 1465,
    "exposure": 2528,
    "click": 170,
    "click_rate": 6.7,
@@ -2275,12 +2283,12 @@
     {
      "name": "네이버 홈",
      "play": 1750,
-     "ratio": 87.4
+     "ratio": 87.2
     },
     {
      "name": "네이버 통합 검색",
-     "play": 175,
-     "ratio": 8.7
+     "play": 178,
+     "ratio": 8.8
     },
     {
      "name": "클립프로필 엔드뷰어",
@@ -2387,7 +2395,7 @@
      "ratio": 3
     }
    ],
-   "last_seen": "2026-12-13T05:00:02.594860+09:00"
+   "last_seen": "2026-12-14T05:00:06.339994+09:00"
   },
   {
    "no": 5142740,
@@ -2532,10 +2540,10 @@
      "ratio": 6
     }
    ],
-   "last_seen": "2026-12-13T05:00:02.594860+09:00"
+   "last_seen": "2026-12-14T05:00:06.339994+09:00"
   }
  ],
  "error": null,
- "session_days_left": -75.0,
+ "session_days_left": -76.0,
  "has_credentials": false
 }
