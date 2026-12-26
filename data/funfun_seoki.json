@@ -6,17 +6,17 @@
  "nickname": "물 만난 약사",
  "followers": 169,
  "registered_at": "2026-06-02T09:35:44.000",
- "fetched_at": "2026-12-26T05:00:04.960495+09:00",
- "data_through": "2026-12-24",
+ "fetched_at": "2026-12-27T05:00:04.969298+09:00",
+ "data_through": "2026-12-25",
  "data_from": "2026-06-02",
  "totals": {
   "play": {
-   "count": 26987,
+   "count": 26992,
    "diff_rate": null,
    "diff_type": null
   },
   "unique_user": {
-   "count": 13501,
+   "count": 13502,
    "diff_rate": null,
    "diff_type": null
   },
@@ -36,14 +36,14 @@
  },
  "recent7": {
   "play": {
-   "count": 40,
-   "diff_rate": 4.8,
+   "count": 39,
+   "diff_rate": 15.2,
    "diff_type": "DOWN"
   },
   "unique_user": {
    "count": 20,
-   "diff_rate": 5.3,
-   "diff_type": "UP"
+   "diff_rate": 0.0,
+   "diff_type": "STALE"
   },
   "like": {
    "count": null,
@@ -56,8 +56,8 @@
    "diff_type": null
   },
   "exposure": 16,
-  "click": 8,
-  "click_rate": 50.0
+  "click": 6,
+  "click_rate": 37.5
  },
  "daily": [
   {
@@ -1699,6 +1699,14 @@
    "revisit_user": 2,
    "follow_contribution": 0,
    "follow": -1
+  },
+  {
+   "date": "2026-12-25",
+   "play": 5,
+   "new_user": 1,
+   "revisit_user": 2,
+   "follow_contribution": 0,
+   "follow": 0
   }
  ],
  "entry_points": [
@@ -1714,7 +1722,7 @@
   },
   {
    "name": "기타",
-   "play": 434,
+   "play": 439,
    "ratio": 1.6
   },
   {
@@ -1804,13 +1812,13 @@
   {
    "age": "AGE_20",
    "gender": "MALE",
-   "play": 195,
+   "play": 196,
    "ratio": 1
   },
   {
    "age": "AGE_20",
    "gender": "FEMALE",
-   "play": 219,
+   "play": 223,
    "ratio": 1
   },
   {
@@ -1835,7 +1843,7 @@
    "age": "AGE_40",
    "gender": "FEMALE",
    "play": 6511,
-   "ratio": 25
+   "ratio": 24
   },
   {
    "age": "AGE_50",
@@ -1876,7 +1884,7 @@
    "category": "OUTDOOR/WATERACTIVITIES",
    "exposure_status": "EXPOSURE",
    "deleted": false,
-   "unique_user": 54,
+   "unique_user": 55,
    "exposure": 23,
    "click": 0,
    "click_rate": 0.0,
@@ -1884,22 +1892,22 @@
     {
      "name": "네이버 통합 검색",
      "play": 73,
-     "ratio": 64.6
+     "ratio": 61.8
     },
     {
      "name": "네이버 클립 검색",
      "play": 27,
-     "ratio": 23.8
+     "ratio": 22.8
     },
     {
      "name": "기타",
-     "play": 9,
-     "ratio": 7.9
+     "play": 14,
+     "ratio": 11.8
     },
     {
      "name": "네이버 클립 정보태그 브릿지",
      "play": 4,
-     "ratio": 3.5
+     "ratio": 3.3
     }
    ],
    "age_gender": [
@@ -1918,38 +1926,38 @@
     {
      "age": "AGE_20",
      "gender": "MALE",
-     "play": 2,
-     "ratio": 2
+     "play": 3,
+     "ratio": 3
     },
     {
      "age": "AGE_20",
      "gender": "FEMALE",
-     "play": 2,
-     "ratio": 2
+     "play": 6,
+     "ratio": 7
     },
     {
      "age": "AGE_30",
      "gender": "MALE",
      "play": 10,
-     "ratio": 12
+     "ratio": 11
     },
     {
      "age": "AGE_30",
      "gender": "FEMALE",
      "play": 9,
-     "ratio": 11
+     "ratio": 10
     },
     {
      "age": "AGE_40",
      "gender": "MALE",
      "play": 9,
-     "ratio": 11
+     "ratio": 10
     },
     {
      "age": "AGE_40",
      "gender": "FEMALE",
      "play": 23,
-     "ratio": 28
+     "ratio": 26
     },
     {
      "age": "AGE_50",
@@ -1961,7 +1969,7 @@
      "age": "AGE_50",
      "gender": "FEMALE",
      "play": 23,
-     "ratio": 28
+     "ratio": 26
     },
     {
      "age": "AGE_60_UP",
@@ -1973,10 +1981,10 @@
      "age": "AGE_60_UP",
      "gender": "FEMALE",
      "play": 3,
-     "ratio": 4
+     "ratio": 3
     }
    ],
-   "last_seen": "2026-12-26T05:00:04.960495+09:00"
+   "last_seen": "2026-12-27T05:00:04.969298+09:00"
   },
   {
    "no": 7064055,
@@ -2106,7 +2114,7 @@
      "ratio": 0
     }
    ],
-   "last_seen": "2026-12-26T05:00:04.960495+09:00"
+   "last_seen": "2026-12-27T05:00:04.969298+09:00"
   },
   {
    "no": 5821345,
@@ -2236,7 +2244,7 @@
      "ratio": 0
     }
    ],
-   "last_seen": "2026-12-26T05:00:04.960495+09:00"
+   "last_seen": "2026-12-27T05:00:04.969298+09:00"
   },
   {
    "no": 5710713,
@@ -2356,7 +2364,7 @@
      "ratio": 3
     }
    ],
-   "last_seen": "2026-12-26T05:00:04.960495+09:00"
+   "last_seen": "2026-12-27T05:00:04.969298+09:00"
   },
   {
    "no": 5352411,
@@ -2491,7 +2499,7 @@
      "ratio": 3
     }
    ],
-   "last_seen": "2026-12-26T05:00:04.960495+09:00"
+   "last_seen": "2026-12-27T05:00:04.969298+09:00"
   },
   {
    "no": 5142740,
@@ -2636,10 +2644,10 @@
      "ratio": 6
     }
    ],
-   "last_seen": "2026-12-26T05:00:04.960495+09:00"
+   "last_seen": "2026-12-27T05:00:04.969298+09:00"
   }
  ],
  "error": null,
- "session_days_left": -88.0,
+ "session_days_left": -89.0,
  "has_credentials": false
 }
