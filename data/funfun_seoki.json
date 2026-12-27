@@ -4,10 +4,10 @@
  "clip_id": "funfun_seoki",
  "profile_key": "dPxqMETGKSZjVeVkDp30",
  "nickname": "물 만난 약사",
- "followers": 169,
+ "followers": 168,
  "registered_at": "2026-06-02T09:35:44.000",
- "fetched_at": "2026-12-27T05:00:04.969298+09:00",
- "data_through": "2026-12-25",
+ "fetched_at": "2026-12-28T05:00:05.339308+09:00",
+ "data_through": "2026-12-26",
  "data_from": "2026-06-02",
  "totals": {
   "play": {
@@ -36,14 +36,14 @@
  },
  "recent7": {
   "play": {
-   "count": 39,
-   "diff_rate": 15.2,
+   "count": 33,
+   "diff_rate": 32.7,
    "diff_type": "DOWN"
   },
   "unique_user": {
-   "count": 20,
-   "diff_rate": 0.0,
-   "diff_type": "STALE"
+   "count": 17,
+   "diff_rate": 19.0,
+   "diff_type": "DOWN"
   },
   "like": {
    "count": null,
@@ -1984,7 +1984,7 @@
      "ratio": 3
     }
    ],
-   "last_seen": "2026-12-27T05:00:04.969298+09:00"
+   "last_seen": "2026-12-28T05:00:05.339308+09:00"
   },
   {
    "no": 7064055,
@@ -2114,7 +2114,7 @@
      "ratio": 0
     }
    ],
-   "last_seen": "2026-12-27T05:00:04.969298+09:00"
+   "last_seen": "2026-12-28T05:00:05.339308+09:00"
   },
   {
    "no": 5821345,
@@ -2124,7 +2124,7 @@
    "thumbnail": "https://clip-service-phinf.pstatic.net/MjAyNjA4MTFfMTg1/MDAxNzg2NDM3MTg3NzQy.udqy3sU0ikc25S-GR5NgY98YoAqrc-KdvPIRzNt9UxUg.lnQhVOmA0afliv0H3RZVVjrPAzLgrt-7-SlMbIQ-Db8g.JPEG/thumbnail-51A949E1-0EFE-4676-B318-F490A625D3C3.jpg",
    "posted_at": "2026-08-11T17:33:14.000+09:00",
    "duration": 42.097,
-   "play": 215,
+   "play": 216,
    "like": 6,
    "category": "OUTDOOR/WATERACTIVITIES",
    "exposure_status": "EXPOSURE",
@@ -2244,7 +2244,7 @@
      "ratio": 0
     }
    ],
-   "last_seen": "2026-12-27T05:00:04.969298+09:00"
+   "last_seen": "2026-12-28T05:00:05.339308+09:00"
   },
   {
    "no": 5710713,
@@ -2364,7 +2364,7 @@
      "ratio": 3
     }
    ],
-   "last_seen": "2026-12-27T05:00:04.969298+09:00"
+   "last_seen": "2026-12-28T05:00:05.339308+09:00"
   },
   {
    "no": 5352411,
@@ -2499,7 +2499,7 @@
      "ratio": 3
     }
    ],
-   "last_seen": "2026-12-27T05:00:04.969298+09:00"
+   "last_seen": "2026-12-28T05:00:05.339308+09:00"
   },
   {
    "no": 5142740,
@@ -2644,10 +2644,10 @@
      "ratio": 6
     }
    ],
-   "last_seen": "2026-12-27T05:00:04.969298+09:00"
+   "last_seen": "2026-12-28T05:00:05.339308+09:00"
   }
  ],
  "error": null,
- "session_days_left": -89.0,
+ "session_days_left": -90.0,
  "has_credentials": false
 }
