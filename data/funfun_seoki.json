@@ -4,19 +4,19 @@
  "clip_id": "funfun_seoki",
  "profile_key": "dPxqMETGKSZjVeVkDp30",
  "nickname": "물 만난 약사",
- "followers": 179,
+ "followers": 182,
  "registered_at": "2026-06-02T09:35:44.000",
- "fetched_at": "2027-01-01T05:00:06.480015+09:00",
- "data_through": "2026-12-30",
+ "fetched_at": "2027-01-02T05:00:00.568476+09:00",
+ "data_through": "2026-12-31",
  "data_from": "2026-06-02",
  "totals": {
   "play": {
-   "count": 26998,
+   "count": 27002,
    "diff_rate": null,
    "diff_type": null
   },
   "unique_user": {
-   "count": 13508,
+   "count": 13511,
    "diff_rate": null,
    "diff_type": null
   },
@@ -36,13 +36,13 @@
  },
  "recent7": {
   "play": {
-   "count": 21,
-   "diff_rate": 38.2,
+   "count": 15,
+   "diff_rate": 62.5,
    "diff_type": "DOWN"
   },
   "unique_user": {
-   "count": 13,
-   "diff_rate": 23.5,
+   "count": 12,
+   "diff_rate": 40.0,
    "diff_type": "DOWN"
   },
   "like": {
@@ -55,9 +55,9 @@
    "diff_rate": null,
    "diff_type": null
   },
-  "exposure": 11,
-  "click": 1,
-  "click_rate": 9.1
+  "exposure": 7,
+  "click": 0,
+  "click_rate": 0.0
  },
  "daily": [
   {
@@ -1747,6 +1747,14 @@
    "revisit_user": 0,
    "follow_contribution": 0,
    "follow": 1
+  },
+  {
+   "date": "2026-12-31",
+   "play": 4,
+   "new_user": 3,
+   "revisit_user": 0,
+   "follow_contribution": 0,
+   "follow": 10
   }
  ],
  "entry_points": [
@@ -1757,7 +1765,7 @@
   },
   {
    "name": "네이버 통합 검색",
-   "play": 1512,
+   "play": 1514,
    "ratio": 5.6
   },
   {
@@ -1832,7 +1840,7 @@
   },
   {
    "name": "네이버 동영상 검색",
-   "play": 1,
+   "play": 3,
    "ratio": 0.0
   }
  ],
@@ -1876,13 +1884,13 @@
   {
    "age": "AGE_40",
    "gender": "MALE",
-   "play": 5213,
+   "play": 5216,
    "ratio": 20
   },
   {
    "age": "AGE_40",
    "gender": "FEMALE",
-   "play": 6511,
+   "play": 6512,
    "ratio": 24
   },
   {
@@ -1924,30 +1932,35 @@
    "category": "OUTDOOR/WATERACTIVITIES",
    "exposure_status": "EXPOSURE",
    "deleted": false,
-   "unique_user": 55,
+   "unique_user": 57,
    "exposure": 24,
    "click": 0,
    "click_rate": 0.0,
    "entry_points": [
     {
      "name": "네이버 통합 검색",
-     "play": 73,
-     "ratio": 61.8
+     "play": 74,
+     "ratio": 61.1
     },
     {
      "name": "네이버 클립 검색",
      "play": 27,
-     "ratio": 22.8
+     "ratio": 22.3
     },
     {
      "name": "기타",
      "play": 14,
-     "ratio": 11.8
+     "ratio": 11.5
     },
     {
      "name": "네이버 클립 정보태그 브릿지",
      "play": 4,
      "ratio": 3.3
+    },
+    {
+     "name": "네이버 동영상 검색",
+     "play": 2,
+     "ratio": 1.6
     }
    ],
    "age_gender": [
@@ -1990,14 +2003,14 @@
     {
      "age": "AGE_40",
      "gender": "MALE",
-     "play": 9,
-     "ratio": 10
+     "play": 11,
+     "ratio": 12
     },
     {
      "age": "AGE_40",
      "gender": "FEMALE",
-     "play": 23,
-     "ratio": 26
+     "play": 24,
+     "ratio": 27
     },
     {
      "age": "AGE_50",
@@ -2024,7 +2037,7 @@
      "ratio": 3
     }
    ],
-   "last_seen": "2027-01-01T05:00:06.480015+09:00"
+   "last_seen": "2027-01-02T05:00:00.568476+09:00"
   },
   {
    "no": 7064055,
@@ -2154,7 +2167,7 @@
      "ratio": 0
     }
    ],
-   "last_seen": "2027-01-01T05:00:06.480015+09:00"
+   "last_seen": "2027-01-02T05:00:00.568476+09:00"
   },
   {
    "no": 5821345,
@@ -2169,20 +2182,20 @@
    "category": "OUTDOOR/WATERACTIVITIES",
    "exposure_status": "EXPOSURE",
    "deleted": false,
-   "unique_user": 181,
+   "unique_user": 182,
    "exposure": 285,
    "click": 16,
    "click_rate": 5.6,
    "entry_points": [
     {
      "name": "네이버 통합 검색",
-     "play": 111,
-     "ratio": 51.8
+     "play": 112,
+     "ratio": 52.0
     },
     {
      "name": "네이버 홈",
      "play": 87,
-     "ratio": 40.6
+     "ratio": 40.4
     },
     {
      "name": "클립프로필 엔드뷰어",
@@ -2192,17 +2205,17 @@
     {
      "name": "네이버 클립 해시태그 그리드뷰",
      "play": 3,
-     "ratio": 1.4
+     "ratio": 1.3
     },
     {
      "name": "플레이스",
      "play": 3,
-     "ratio": 1.4
+     "ratio": 1.3
     },
     {
      "name": "네이버 클립 검색",
      "play": 3,
-     "ratio": 1.4
+     "ratio": 1.3
     },
     {
      "name": "네이버 클립 추천",
@@ -2250,7 +2263,7 @@
     {
      "age": "AGE_40",
      "gender": "MALE",
-     "play": 56,
+     "play": 57,
      "ratio": 28
     },
     {
@@ -2284,7 +2297,7 @@
      "ratio": 0
     }
    ],
-   "last_seen": "2027-01-01T05:00:06.480015+09:00"
+   "last_seen": "2027-01-02T05:00:00.568476+09:00"
   },
   {
    "no": 5710713,
@@ -2404,7 +2417,7 @@
      "ratio": 3
     }
    ],
-   "last_seen": "2027-01-01T05:00:06.480015+09:00"
+   "last_seen": "2027-01-02T05:00:00.568476+09:00"
   },
   {
    "no": 5352411,
@@ -2539,7 +2552,7 @@
      "ratio": 3
     }
    ],
-   "last_seen": "2027-01-01T05:00:06.480015+09:00"
+   "last_seen": "2027-01-02T05:00:00.568476+09:00"
   },
   {
    "no": 5142740,
@@ -2684,10 +2697,10 @@
      "ratio": 6
     }
    ],
-   "last_seen": "2027-01-01T05:00:06.480015+09:00"
+   "last_seen": "2027-01-02T05:00:00.568476+09:00"
   }
  ],
  "error": null,
- "session_days_left": -94.0,
+ "session_days_left": -95.0,
  "has_credentials": false
 }
